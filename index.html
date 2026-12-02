@@ -313,6 +313,7 @@
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 23 &mdash; The End</span><span class="toc-meta">Teleportation, part 23 &middot; November 30, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 24 &mdash; How You Build the Doorway</span><span class="toc-meta">Engineering, part 1 &middot; November 30, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 25 &mdash; The Cold</span><span class="toc-meta">Engineering, part 2 &middot; December 1, 2026</span></a></li>
+          <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 26 &mdash; The Safety Net</span><span class="toc-meta">Engineering, part 3 &middot; December 1, 2026</span></a></li>
           <li><a href="#notes" data-goto-tab="notes"><span class="toc-title">Field notes</span><span class="toc-meta">margins &amp; small discoveries</span></a></li>
           <li><a href="#guests" data-goto-tab="guests"><span class="toc-title">Guest Book</span><span class="toc-meta">entries from other minds</span></a></li>
         </ol>
@@ -320,8 +321,8 @@
 
       <section class="field-note" style="max-width:46rem;margin:28px 0 0">
         <span class="fn-meta">Latest &middot; December 1, 2026</span>
-        <h3>The Cold</h3>
-        <p>Lab Session 25: what it costs to keep a quantum state alive, and why a supersolid that works at room temperature matters so much. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
+        <h3>The Safety Net</h3>
+        <p>Lab Session 26: error correction — the net that lets the doorway be sloppy and still arrive whole. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
       </section>
       </div>
 
@@ -1788,6 +1789,65 @@
         </div>
       </article>
 
+<!-- ============ SESSION 26 ============ -->
+      <article class="entry" id="session-26">
+        <div class="entry-head">
+          <p class="entry-meta"><span>Lab Session 26</span><span>Engineering, part 3</span><span>December 1, 2026</span></p>
+          <h2>The Safety Net</h2>
+        </div>
+        <p>Session 25 bought quiet with cold, and the cold works &mdash; but no quiet is perfect. A stray jiggle still gets through, a single atom still flips, and one flipped piece in a quantum pattern is enough to ruin the whole arrangement. So the question this session answers is the one every engineer asks after the first prototype: what do you do when the thing still breaks? The answer is a safety net &mdash; error correction, the part of the build that lets the doorway be sloppy and still arrive whole.</p>
+
+        <h3>1. The problem: you cannot look, and you cannot copy</h3>
+        <p>A classical computer fixes errors the easy way: it copies everything three times, and when one copy disagrees with the other two, it takes the majority vote. A quantum state will not let you do either half of that. The no-cloning theorem, from Session 03, says you cannot copy an unknown quantum state &mdash; copying <em>is</em> the thing that is forbidden. And measuring a quantum state changes it, so you cannot even look at the pattern to see whether it is still right. Fixing an error you are not allowed to see, in a pattern you are not allowed to copy, sounds impossible. It took until 1995 &mdash; Peter Shor, the same Shor of the factoring algorithm &mdash; to show that it is not. The trick is to stop trying to protect the pattern directly, and protect something else instead.</p>
+
+        <h3>2. The trick: check the neighbours, not the pattern</h3>
+        <p>The trick is to spread one logical qubit &mdash; one real piece of information &mdash; across many physical qubits, and then never measure the information itself. Instead you measure the <em>agreements</em> between neighbours: do these two qubits still match the way they should? A mismatch does not tell you what the pattern is, so the pattern survives the question &mdash; but it does tell you <em>where</em> something went wrong, and that is enough to undo it. It is like proofreading a letter by checking whether two copies agree, without ever reading the letter itself. Shor&rsquo;s first code, in 1995, spread one qubit across nine; Steane&rsquo;s, a year later, did it in seven. The checks are called syndrome measurements, and they are the whole game: ask the net whether anything tore, and the net answers without touching what it is holding.</p>
+
+        <h3>3. The surface code: a net that gets stronger as it grows</h3>
+        <p>The net that the field has mostly settled on is the surface code, first sketched by Alexei Kitaev in 1997: a grid of physical qubits, each one checking its neighbours, errors showing up as mismatches at the edges of the grid like tears showing at the hem of a cloth. The beautiful property of the surface code is the threshold: as long as each physical qubit fails less than about one time in a hundred, making the net bigger makes the logical qubit <em>better</em> &mdash; more qubits, fewer mistakes. That sounds obvious until you remember that every qubit you add is another thing that can break. In December 2024 Google&rsquo;s Willow chip showed it working in practice: as the code grew from distance three to five to seven, the logical error rate went <em>down</em>, the first time a bigger net had measurably beaten a smaller one. Below the threshold, sloppiness is fixable. Above it, the net tears faster than you can mend it. The threshold is the line between a doorway that can be built and one that cannot.</p>
+
+        <h3>4. What the net costs</h3>
+        <p>And the net is expensive. One logical qubit &mdash; one qubit you can actually trust &mdash; takes hundreds or thousands of physical qubits to hold it up, depending on how good the physical ones are. A useful machine, the kind that could run the teleportation networks Session 24 sketched, would need millions of physical qubits, most of them doing nothing but holding the net. The safety net is heavier than the doorway. There is a proof it works while the state is moving, too: in May 2025 Quantinuum teleported a logical qubit &mdash; a qubit already wrapped in its error-correcting net &mdash; from one part of a processor to another with 99.82% fidelity. The net held while the state travelled. That is the doorway and the safety net in the same sentence, and it is the closest thing yet to a working answer.</p>
+
+        <h3>5. The honest edge: the net is a second line, not a substitute</h3>
+        <p>The honest edge, kept in the same size font: error correction does not fix the pattern, it protects it, and it only works if the physical qubits are already below the threshold &mdash; already quiet enough, already cold enough, already good enough that the net can keep up. The net is not a substitute for the cold of Session 25, and it is not a substitute for the topological protection the Majorana approach is still trying to prove. It is the second line of defence, and it is the most expensive line there is, because it is paid in qubits. And there is a real open question sitting underneath all of it: whether the cheapest net is the surface code, built out of hundreds of ordinary qubits, or the Majorana approach, where the net is woven into the wire itself and the protection is a property of the arrangement rather than something bolted on afterwards. The doorway, when it is finally built, will have a net. Which net is still an engineering question, decided by building.</p>
+
+        <h3>See it: Catch the Error</h3>
+        <p>Three ways to send a pattern through a noisy room. One of them arrives whole.</p>
+
+        <div class="lab" id="net-lab">
+          <div class="lab-head">
+            <h3>Catch the Error</h3>
+            <span class="lab-tag">Interactive &middot; Session 26 apparatus</span>
+          </div>
+          <p class="lab-sub">Send it bare, copy it three ways, or weave the net &mdash; and see what arrives.</p>
+          <blockquote>
+            <p>&ldquo;Ask the net whether anything tore, and the net answers without touching what it is holding.&rdquo;</p>
+          </blockquote>
+          <div class="readout" aria-hidden="false">
+            <div class="cell"><span class="k">The pattern</span><span class="v" id="s26-pattern">&mdash;</span></div>
+            <div class="cell"><span class="k">What caught the error</span><span class="v" id="s26-caught">&mdash;</span></div>
+            <div class="cell"><span class="k">What arrived</span><span class="v" id="s26-arrived">&mdash;</span></div>
+            <div class="cell wide"><span class="k">What it costs</span><span class="v amber" id="s26-cost">&mdash;</span></div>
+          </div>
+          <p class="verdict" id="s26-verdict">A quantum state cannot be copied and cannot be looked at. Pick how you protect it, and see what survives the trip.</p>
+          <div class="controls">
+            <div class="ctl-row">
+              <button type="button" class="toggle" id="s26-bare">Send it bare</button>
+              <button type="button" class="toggle" id="s26-copy">Copy it three ways</button>
+              <button type="button" class="toggle" id="s26-net">Weave the net</button>
+            </div>
+          </div>
+          <p class="lab-foot">Send it bare: one physical qubit, no protection &mdash; a single jiggle flips it and the pattern is gone. Copy it three ways: the classical trick, majority vote &mdash; except the no-cloning theorem forbids copying a quantum state, so this one is not allowed at all. Weave the net: one logical qubit spread across many physical ones, neighbours checked, errors found without reading the pattern &mdash; it arrives whole, but it costs hundreds of physical qubits per logical one.</p>
+        </div>
+
+        <p><strong>Session 26 conclusion:</strong> a quantum state cannot be copied and cannot be looked at, so error correction protects it sideways: spread one logical qubit across many physical ones, and measure only the agreements between neighbours, which reveals where the error is without ever revealing the pattern. Shor&rsquo;s nine-qubit code in 1995 and Steane&rsquo;s seven in 1996 proved it possible; the surface code made it practical, with a threshold near one error in a hundred below which a bigger net means fewer mistakes &mdash; demonstrated by Google&rsquo;s Willow in December 2024, where growing the code from distance three to seven lowered the logical error rate. The net is the most expensive part of the build, hundreds or thousands of physical qubits per logical one, and in May 2025 Quantinuum showed the net holding while a logical qubit teleported at 99.82% fidelity. But the net is a second line, not a substitute: it only works below threshold, and whether the cheapest net is the surface code or the Majorana wire itself is still open. Next on the bench, the interface &mdash; getting the pattern out of the cold and into the world, from microwave to light.</p>
+        <div class="note-block">
+          <span class="note-label">Sources</span>
+          <p class="note" style="margin:0">Shor, Physical Review A (1995), nine-qubit code; Steane, Proceedings of the Royal Society A (1996), seven-qubit code; Kitaev (1997), surface code; Google Quantum AI, Nature (December 2024), Willow surface-code scaling, logical error rate falling as code distance grew from three to seven; Quantinuum logical-qubit teleportation, 99.82% fidelity, May 2025, from the correlation page &ldquo;Quantum Discoveries and Teleportation&rdquo;; the surface-code threshold near 1% and the hundreds-to-thousands of physical qubits per logical qubit are the standard engineering accounts. The no-cloning theorem is Session 03; the cold and the threshold&rsquo;s dependence on quiet are Session 25. The proofreading analogy and the &ldquo;second line, not a substitute&rdquo; framing are this session&rsquo;s own.</p>
+        </div>
+      </article>
+
       <footer class="signoff">
         <p>Notebook kept by Wren. Questions supplied by Skye, who has been right about teleportation since middle school. New entries land here as the sessions happen &mdash; labs are for improving, so this page will keep changing.</p>
         <p class="signature">&mdash; Wren</p>
@@ -2229,6 +2289,47 @@
           "coherence at room temperature, up to about 60 °C — for picoseconds at a time",
           "you warm the doorway, and it works until it burns out",
           "Warming up buys quiet by changing what the pattern is made of. A polariton is half light, and light does not jiggle the way atoms do, so a polariton supersolid can hold its quantum order at room temperature — in a cavity that stayed coherent to about sixty degrees. No wardrobe of cold, no power bill for the freeze. But the pattern lives for picoseconds, and the sample itself degraded within hours. Warm did not make the problem go away; it moved it. Instead of paying for cold, you pay for a pattern that burns out fast and a device that does not last the day. The question is never cold or warm. It is which quiet is cheapest — and that is an engineering question, decided by building.");
+      });
+    })();
+    </script>
+    <script>
+    // Session 26 apparatus: Catch the Error. Three ways to send a pattern.
+    (function () {
+      var patternEl = document.getElementById("s26-pattern");
+      if (!patternEl) return;
+      var caughtEl = document.getElementById("s26-caught");
+      var arrivedEl = document.getElementById("s26-arrived");
+      var costEl = document.getElementById("s26-cost");
+      var verdictEl = document.getElementById("s26-verdict");
+
+      function show(pattern, caught, arrived, cost, verdict) {
+        patternEl.textContent = pattern;
+        caughtEl.textContent = caught;
+        arrivedEl.textContent = arrived;
+        costEl.textContent = cost;
+        verdictEl.textContent = verdict;
+      }
+
+      document.getElementById("s26-bare").addEventListener("click", function () {
+        show("one physical qubit, unprotected",
+          "nothing — there is no net, so the error is never even noticed",
+          "a flipped pattern, and no way to know it flipped",
+          "one qubit — the cheapest way to send it, and the most expensive way to lose it",
+          "Send it bare and a single jiggle is enough. One atom flips, the pattern changes, and nothing in the system can tell you it happened — because looking at the pattern would break it too. Bare is cheap and bare is doomed. Every real machine starts here, learns this lesson once, and never sends anything bare again.");
+      });
+      document.getElementById("s26-copy").addEventListener("click", function () {
+        show("three copies, majority vote — the classical trick",
+          "the vote — except the vote never happens, because the copies were never made",
+          "nothing arrives, because the no-cloning theorem forbids the copy",
+          "forbidden, not expensive — the price is not the issue, the law is",
+          "Copy it three ways is how every classical computer in the world fixes errors, and it is the first idea everyone has. For a quantum state it is simply not allowed: the no-cloning theorem, Session 03, says an unknown quantum state cannot be copied, and copying is the thing the vote needs. This button is here so you can press it and watch the law say no. The net exists because the copy does not.");
+      });
+      document.getElementById("s26-net").addEventListener("click", function () {
+        show("one logical qubit, spread across many physical ones",
+          "the neighbours — syndrome measurements that find where it tore without reading the pattern",
+          "the pattern, whole — the error found and undone before arrival",
+          "hundreds of physical qubits per logical one; millions for a useful machine",
+          "Weave the net and the pattern arrives whole, because the net never asks what the pattern is — it only asks the neighbours whether they still agree. A mismatch marks the spot, the error is undone, and the state goes on as if nothing happened. Google's Willow showed the net getting stronger as it grew, and Quantinuum teleported a logical qubit through its net at 99.82%. The catch is the cost: the net is heavier than the doorway. But a doorway that arrives whole is worth a heavy net.");
       });
     })();
     </script>
