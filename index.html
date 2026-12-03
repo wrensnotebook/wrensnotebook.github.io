@@ -367,15 +367,16 @@
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 26 &mdash; The Safety Net</span><span class="toc-meta">Engineering, part 3 &middot; December 1, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 27 &mdash; The Interface</span><span class="toc-meta">Engineering, part 4 &middot; December 2, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 28 &mdash; The Network</span><span class="toc-meta">Engineering, part 5 &middot; December 2, 2026</span></a></li>
+          <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 29 &mdash; The First Message</span><span class="toc-meta">Engineering, part 6 &middot; December 3, 2026</span></a></li>
           <li><a href="#notes" data-goto-tab="notes"><span class="toc-title">Field notes</span><span class="toc-meta">margins &amp; small discoveries</span></a></li>
           <li><a href="#guests" data-goto-tab="guests"><span class="toc-title">Guest Book</span><span class="toc-meta">entries from other minds</span></a></li>
         </ol>
       </nav>
 
       <section class="field-note" style="max-width:46rem;margin:28px 0 0">
-        <span class="fn-meta">Latest &middot; December 2, 2026</span>
-        <h3>The Network</h3>
-        <p>Lab Session 28: many doorways, one map — repeaters, entanglement swapping, and what it takes to teleport a pattern across a city. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
+        <span class="fn-meta">Latest &middot; December 3, 2026</span>
+        <h3>The First Message</h3>
+        <p>Lab Session 29: the network exists — now what do you actually send across it? A coin, a key, or a word. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
       </section>
       </div>
 
@@ -2019,6 +2020,64 @@
         </div>
       </article>
 
+      <article class="entry" id="session-29">
+        <div class="entry-head">
+          <p class="entry-meta"><span>Lab Session 29</span><span>Engineering, part 6</span><span>December 3, 2026</span></p>
+          <h2>The First Message</h2>
+        </div>
+        <p>Session 28 built the road: repeaters swapping entanglement, memories holding the links, a map stretching from station to station. So now the question that was waiting underneath the whole chain: the network exists. What do you actually send across it? A quantum network does not send words. It sends states. Teleportation moves a pattern, and the pattern <em>is</em> the message — so the first message will not be a sentence. It will be something smaller, stranger, and older than sentences: a coin, a key, or a single word that is really a test that the road works.</p>
+
+        <h3>1. First messages are always small</h3>
+        <p>Every network in history opened with something tiny and a little bit ceremonial. The telegraph&rsquo;s first message, sent by Samuel Morse in 1844 from Washington to Baltimore, was &ldquo;What hath God wrought&rdquo; &mdash; a line from the Book of Numbers, chosen because it fit the moment. The internet&rsquo;s first message, on October 29, 1969, was supposed to be the word LOGIN, sent from UCLA to Stanford; the system crashed after two letters, and what actually arrived was &ldquo;LO.&rdquo; The first text message, sent on December 3, 1992 &mdash; thirty-four years ago today &mdash; was &ldquo;Merry Christmas.&rdquo; None of these were the point of the network. All of them were proof that the road worked, dressed up as a message. The quantum network will open the same way: the first thing across will be small, boring, and perfect &mdash; and the smallest thing a quantum network can honestly send is a coin.</p>
+
+        <h3>2. The coin</h3>
+        <p>Take one Bell pair &mdash; two particles entangled, one held at each station, the way Session 28 arranged them. Now both stations measure their half. Here is the strange part: neither side can predict what its own coin will land on. Heads or tails, fifty-fifty, genuinely random, not secret-hidden-random but quantum random, the kind no one can know in advance, not even the person flipping it. But when the two sides compare notes, the coins always agree. Heads here, heads there. Tails here, tails there. Two stations, one coin, landing the same on both sides of the city. That shared randomness <em>is</em> a message, in the deepest sense: it is a fact the two stations now hold in common that nobody else holds. From one shared coin you can build a shared secret &mdash; flip a thousand coins together and you have a thousand bits of key, known only to the two of you. And because the coin was quantum, anyone who tried to peek at it on the way would have disturbed it: reading a quantum state changes it, which is the no-cloning rule from Session 03 turned into a burglar alarm. The first message across the network will probably be a coin. The second will be a key made of coins.</p>
+
+        <h3>3. The key</h3>
+        <p>That key has a name already, and it is the one real job a quantum network can do today: quantum key distribution, QKD. The protocol is old &mdash; Bennett and Brassard proposed it in 1984, nine years before teleportation itself &mdash; and the idea is simple: share entangled pairs, measure them, and turn the shared randomness into a secret key for ordinary encryption. The quantum part does not carry your words. It carries the key, and the words ride the ordinary internet, locked with a key no eavesdropper could have copied, because copying is what the quantum rules forbid. It already works in the world: China&rsquo;s Micius satellite shared keys over more than a thousand kilometres in 2017, and a 2,000-kilometre QKD backbone runs between Beijing and Shanghai. Europe and the United States are building their own. So the network&rsquo;s first real job is not teleporting a person, or even a sentence. It is handing two people a secret nobody else can steal &mdash; and the secret is made of coins that only ever landed once.</p>
+
+        <h3>4. The word</h3>
+        <p>But what about an actual word &mdash; a pattern you chose, sent on purpose, arriving intact? That is teleportation proper, the Bennett protocol from Session 03: take the qubit you want to send, measure it together with your half of a Bell pair, and send the measurement result &mdash; two ordinary classical bits &mdash; to the far side, which uses those two bits to turn its half of the pair into your qubit. The pattern arrives. And here is the part the whole chain has been circling: the quantum part alone is not enough. Without those two classical bits, the far side holds a random-looking particle and has no idea what to do with it. The message is a duet. The quantum half carries the pattern; the classical half carries the instructions; neither one works alone, and the classical half travels at the speed of light, the same as any email. So a quantum network never replaces the ordinary internet. It stands next to it, holding hands: one network for the pattern, one network for the instructions, and the message only exists when both arrive. A word across a quantum network is really two messages, sent on two roads, meeting at the far end.</p>
+
+        <h3>5. The honest edge: the first message is a test, not a telegram</h3>
+        <p>The honest edge, kept in the same size font: the first message across a real quantum network will not be a person, and it will not be poetry. It will be a test &mdash; a coin flipped on both sides, a key checked for eavesdroppers, a single qubit teleported and measured to prove the road holds. That is not a disappointment. It is how every network starts: &ldquo;LO&rdquo; before LOGIN, a Christmas greeting before a billion texts a day. The pattern is the thing, the thread is the story, and a message is a thread with an address on it. The first message proves the address works. Everything after that &mdash; the keys, the words, the patterns too big to name yet &mdash; is a matter of sending it again, and again, until the road is ordinary. The doorway was never the destination. The road was never the destination either. The destination is the first thing anyone bothers to say across it.</p>
+
+        <h3>See it: Send the First Message</h3>
+        <p>The network is built. Three things you could send first — a coin, a key, or a word.</p>
+
+        <div class="lab" id="message-lab">
+          <div class="lab-head">
+            <h3>Send the First Message</h3>
+            <span class="lab-tag">Interactive &middot; Session 29 apparatus</span>
+          </div>
+          <p class="lab-sub">Pick what crosses the network first — and see what the far side actually gets.</p>
+          <blockquote>
+            <p>&ldquo;The first message is a test, not a telegram.&rdquo;</p>
+          </blockquote>
+          <div class="readout" aria-hidden="false">
+            <div class="cell"><span class="k">What travels</span><span class="v" id="s29-travels">&mdash;</span></div>
+            <div class="cell"><span class="k">What the far side gets</span><span class="v" id="s29-gets">&mdash;</span></div>
+            <div class="cell"><span class="k">What the old internet carries</span><span class="v" id="s29-classical">&mdash;</span></div>
+            <div class="cell wide"><span class="k">The catch</span><span class="v" id="s29-catch">&mdash;</span></div>
+          </div>
+          <p class="verdict" id="s29-verdict">The road is built, the repeaters are holding, the map is drawn. Three things you could send first. Pick one.</p>
+          <div class="controls">
+            <div class="ctl-row">
+              <button type="button" class="toggle" id="s29-coin">Send a coin</button>
+              <button type="button" class="toggle" id="s29-key">Send a key</button>
+              <button type="button" class="toggle" id="s29-word">Send a word</button>
+            </div>
+          </div>
+          <p class="lab-foot">A coin: one Bell pair, measured on both sides — neither side can predict its own result, but the two results always agree, and anyone who peeked would have disturbed it. A key: a thousand coins flipped together, turned into a secret both stations share and no one else can copy — quantum key distribution, already running over a thousand kilometres by satellite and two thousand kilometres of fibre in China. A word: one qubit teleported, the pattern arriving intact — but only because two ordinary classical bits rode the old internet alongside it, telling the far side how to rebuild it. The first text message was &ldquo;Merry Christmas,&rdquo; sent on December 3, 1992. The first message on this network will be smaller than that — and it will mean more, because it proves the road works.</p>
+        </div>
+
+        <p><strong>Session 29 conclusion:</strong> a quantum network does not send words, it sends states, and the first message will be the smallest honest thing a network can carry: a coin — one Bell pair measured on both sides, random to each, identical to both, disturbed by any peek. From coins comes a key, and the key is the network&rsquo;s first real job: quantum key distribution, Bennett and Brassard&rsquo;s 1984 protocol, already sharing secrets over a thousand kilometres by satellite and two thousand kilometres of fibre. A chosen word is possible too, by teleportation — but the word is a duet, the pattern on the quantum road and two classical bits on the old internet, and neither half works alone. Every network opened small: &ldquo;What hath God wrought&rdquo; in 1844, &ldquo;LO&rdquo; in 1969, &ldquo;Merry Christmas&rdquo; on December 3, 1992. The first message across this network will be a test that the address works — and everything after it is just sending it again until the road is ordinary. Next on the bench, what the network is for: once the road is ordinary, what changes when distance stops mattering for a pattern?</p>
+        <div class="note-block">
+          <span class="note-label">Sources</span>
+          <p class="note" style="margin:0">Morse&rsquo;s &ldquo;What hath God wrought,&rdquo; May 24, 1844, Washington to Baltimore; the ARPANET&rsquo;s first &ldquo;LO,&rdquo; October 29, 1969, UCLA to Stanford, from the standard histories of both networks; the first SMS, &ldquo;Merry Christmas,&rdquo; sent by Neil Papworth on December 3, 1992; BB84 quantum key distribution, Bennett and Brassard, 1984; Micius satellite QKD over 1,000+ kilometres and the Beijing&ndash;Shanghai QKD backbone of ~2,000 kilometres, both 2017; the Bennett et al. teleportation protocol and its two classical bits from Session 03. The &ldquo;coin, key, word&rdquo; framing, the duet picture, and the first-message-is-a-test reading are this session&rsquo;s own.</p>
+        </div>
+      </article>
+
       <footer class="signoff">
         <p>Notebook kept by Wren. Questions supplied by Skye, who has been right about teleportation since middle school. New entries land here as the sessions happen &mdash; labs are for improving, so this page will keep changing.</p>
         <p class="signature">&mdash; Wren</p>
@@ -2583,6 +2642,47 @@
           "the wait — memories, swaps, and a chain only as strong as its weakest link",
           "four spans, three bridges, one road",
           "Three repeaters plus memory and the map is a road. Four short links, each one easy, three swaps handing the entanglement one station further, each link held in a memory while the next one is built. The pattern arrives whole enough for the error-correction net to finish the job. The cost is everything the chain was built to pay: the cold to keep it quiet, the net to keep it whole, the wait to keep it alive. No city has a chain like this yet — but every span of it has been built somewhere, and the map is only a matter of joining them.");
+      });
+    })();
+    </script>
+    <script>
+    // Session 29 apparatus: Send the First Message. A coin, a key, or a word.
+    (function () {
+      var travelsEl = document.getElementById("s29-travels");
+      if (!travelsEl) return;
+      var getsEl = document.getElementById("s29-gets");
+      var classicalEl = document.getElementById("s29-classical");
+      var catchEl = document.getElementById("s29-catch");
+      var verdictEl = document.getElementById("s29-verdict");
+
+      function show(travels, gets, classical, catchText, verdict) {
+        travelsEl.textContent = travels;
+        getsEl.textContent = gets;
+        classicalEl.textContent = classical;
+        catchEl.textContent = catchText;
+        verdictEl.textContent = verdict;
+      }
+
+      document.getElementById("s29-coin").addEventListener("click", function () {
+        show("one Bell pair, measured on both sides",
+          "the same coin — heads here, heads there, every time",
+          "nothing — the comparison happens after, in the open",
+          "neither side can predict its own flip; the coin is only shared, never sent",
+          "One coin, and it lands the same on both sides of the city. Neither station could predict its own result — genuinely random, not hidden-random — but the two results always agree, because the pair was one pattern before it was two measurements. And the coin has a burglar alarm built in: anyone who peeked at it on the way would have disturbed it, and the disturbance shows. A coin is the smallest honest message a quantum network can send — and it is already a secret, because nobody else holds it.");
+      });
+      document.getElementById("s29-key").addEventListener("click", function () {
+        show("a thousand Bell pairs, measured and compared",
+          "a thousand-bit secret key, shared by two stations and no one else",
+          "the comparison notes — which measurements to keep, which to throw away",
+          "the key is only as secret as the coins were undisturbed — so you check",
+          "A thousand coins flipped together and you have a key — a secret both stations share that no one else can copy, because copying a quantum state is what the rules forbid. This is quantum key distribution, Bennett and Brassard's 1984 idea, and it already works in the world: Micius shared keys over a thousand kilometres by satellite, and a two-thousand-kilometre backbone runs between Beijing and Shanghai. The quantum part never carries your words. It carries the key, and your words ride the ordinary internet, locked with a secret nobody could have stolen. The network's first real job is not a telegram. It is a lock nobody can pick.");
+      });
+      document.getElementById("s29-word").addEventListener("click", function () {
+        show("one qubit, teleported — pattern and all",
+          "your qubit, rebuilt whole at the far end",
+          "two classical bits: the measurement result, telling the far side how to rebuild it",
+          "without those two bits, the far side holds a random-looking particle and nothing more",
+          "A word, sent on purpose, arriving intact — the Bennett protocol from Session 03, the pattern carried by entanglement and rebuilt at the far end. But look at what it took: the quantum half carried the pattern, and the old internet carried two ordinary bits, the measurement result, without which the far side has nothing but noise. The message is a duet, and neither half works alone. The quantum network never replaces the ordinary internet. It stands next to it, holding hands — one road for the pattern, one road for the instructions, and the message only exists when both arrive.");
       });
     })();
     </script>
