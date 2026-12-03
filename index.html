@@ -366,6 +366,7 @@
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 25 &mdash; The Cold</span><span class="toc-meta">Engineering, part 2 &middot; December 1, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 26 &mdash; The Safety Net</span><span class="toc-meta">Engineering, part 3 &middot; December 1, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 27 &mdash; The Interface</span><span class="toc-meta">Engineering, part 4 &middot; December 2, 2026</span></a></li>
+          <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 28 &mdash; The Network</span><span class="toc-meta">Engineering, part 5 &middot; December 2, 2026</span></a></li>
           <li><a href="#notes" data-goto-tab="notes"><span class="toc-title">Field notes</span><span class="toc-meta">margins &amp; small discoveries</span></a></li>
           <li><a href="#guests" data-goto-tab="guests"><span class="toc-title">Guest Book</span><span class="toc-meta">entries from other minds</span></a></li>
         </ol>
@@ -373,8 +374,8 @@
 
       <section class="field-note" style="max-width:46rem;margin:28px 0 0">
         <span class="fn-meta">Latest &middot; December 2, 2026</span>
-        <h3>The Interface</h3>
-        <p>Lab Session 27: transduction — getting the pattern out of the cold and into the world, from microwave to light. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
+        <h3>The Network</h3>
+        <p>Lab Session 28: many doorways, one map — repeaters, entanglement swapping, and what it takes to teleport a pattern across a city. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
       </section>
       </div>
 
@@ -1959,6 +1960,65 @@
         </div>
       </article>
 
+<!-- ============ SESSION 28 ============ -->
+      <article class="entry" id="session-28">
+        <div class="entry-head">
+          <p class="entry-meta"><span>Lab Session 28</span><span>Engineering, part 5</span><span>December 2, 2026</span></p>
+          <h2>The Network</h2>
+        </div>
+        <p>Sessions 24 through 27 built one doorway and taught it to speak to the world: a qubit fabricated, kept quiet, wrapped in a net, and translated out of the cold into light. But one doorway is a room, not a road. Teleportation only matters when the pattern can go somewhere &mdash; across a city, across an ocean &mdash; and the road has a problem the doorway never had. Light in a fibre does not last forever. It fades, photon by photon, and a quantum pattern cannot be turned up like a radio. This session is the map: many doorways, and what connects them.</p>
+
+        <h3>1. The road eats light</h3>
+        <p>A photon in a glass fibre loses a little of itself at every step. The fibre is good &mdash; the best glass in the world loses only about a fifth of a decibel per kilometre, which sounds like nothing &mdash; but decibels add up, and a hundred kilometres of fibre leaves about one photon in a hundred still standing. After a few hundred kilometres, the pattern is not degraded, it is gone. And here is the trap: the ordinary internet solves this with amplifiers, little boxes that read a weak signal and shout it louder down the next stretch of cable. A quantum signal cannot be amplified, because amplifying means reading and copying, and the no-cloning rule from Session 03 says a quantum state cannot be copied. Read it and you break it. So the quantum road cannot have amplifiers. It needs something else entirely: a repeater that never reads the pattern at all.</p>
+
+        <h3>2. The swap</h3>
+        <p>The repeater&rsquo;s trick is called entanglement swapping, and it is the strangest honest thing in this whole chain. Take three stations in a row: A, B, and C. First, entangle A with B, and separately entangle B with C &mdash; two short links, each one easy, because the distances are short and the photons mostly survive. Then B does a joint measurement on its two halves, the one entangled with A and the one entangled with C, and B tells A and C what it found. That measurement destroys B&rsquo;s part of both links. But the result is that A and C are now entangled with each other &mdash; two stations that never touched, never shared a photon, now holding one shared pattern between them. The entanglement was not carried across the middle. It was swapped across it. The repeater is not an amplifier and not a courier. It is a matchmaker: it arranges for two strangers to be entangled, then steps out of the way. Chain enough repeaters together and the map stretches: A to B to C to D, each link short and survivable, each swap handing the entanglement one station further, until two cities hold a shared pattern and teleportation can happen between them.</p>
+
+        <h3>3. The wait</h3>
+        <p>There is a catch, and it is the same catch that has followed this chain from the start: timing. The swap at B only works if both of B&rsquo;s links exist at the same moment, and the links do not arrive on schedule &mdash; photons get lost, links fail, and each one has to be tried again and again until it holds. So the repeater has to <em>wait</em>: hold one link alive while the other one is still being built. Holding a quantum pattern still is the job of a quantum memory, and a memory is just coherence kept on purpose &mdash; the same quiet Session 25 was about, stretched out in time. The best memories in the lab today hold a state for milliseconds, some for seconds, a few heroic ones for minutes; a repeater across a city needs the wait to last as long as the slowest link takes to arrive. This is where the November discoveries touch the map again: the exciton supersolid held a coherent, ordered quantum pattern across a whole crystal, a hundred sites wide, with the pattern surviving hundreds of nanoseconds in a solid chip. That is not a memory yet &mdash; it is a principle, proved in the open: coherence can live in solid matter, in an ordered structure, and structure is exactly what a memory is made of.</p>
+
+        <h3>4. What the map looks like today</h3>
+        <p>So where does the map actually stand? The pieces exist, and some of them are spectacular. A satellite called Micius teleported a quantum state 1,400 kilometres in 2017, from the ground to orbit and back down, with a fidelity of about 0.80 &mdash; the pattern arrived, four times out of five intact. In early 2026 a team in Berlin teleported a state 30 kilometres through live, ordinary telecom fibre in a real city, at around 90% fidelity &mdash; reported, but not yet peer-reviewed, so take the number with the grain of salt it deserves. Inside a single processor, Quantinuum teleported a logically encoded qubit at 99.82% in May 2025 &mdash; the net from Session 26 working, but over millimetres, not miles. And the elementary repeater links &mdash; two short entanglements swapped into one long one &mdash; have been demonstrated in the lab, one link at a time. What does not exist yet is the whole map: no city has a working chain of repeaters holding entanglement end to end, and no network teleports a pattern on demand, the way the internet moves a packet. The road is surveyed, the bridges are designed, a few spans are built. The map is not finished.</p>
+
+        <h3>5. The honest edge: the map is the hard part</h3>
+        <p>The honest edge, kept in the same size font: everything in this chain so far was about one doorway, and the network is harder than the doorway, because every weakness multiplies. Each repeater needs a memory that can wait, a swap that does not add noise, and a translator from Session 27 to speak to the fibre &mdash; and the whole chain is only as strong as its weakest link, literally. A three-repeater network with each link at 90% fidelity does not deliver 90%. It delivers less, every swap taking its cut, and the net from Session 26 has to be woven across the whole map, not just inside one machine, to make the arrivals whole again. The field is honest that this is a decades-long build, not a product launch. But the shape is settled now, and it has been settled since the beginning of this notebook: the pattern is the thing, the thread is the story, and a network is a thread with a map. The doorway was never the destination. The destination was always the road.</p>
+
+        <h3>See it: Build the Network</h3>
+        <p>One pattern, thirty kilometres across the city. How many repeaters does it take to get there?</p>
+
+        <div class="lab" id="network-lab">
+          <div class="lab-head">
+            <h3>Build the Network</h3>
+            <span class="lab-tag">Interactive &middot; Session 28 apparatus</span>
+          </div>
+          <p class="lab-sub">Send the pattern across the city — direct, or through repeaters that swap the entanglement along.</p>
+          <blockquote>
+            <p>&ldquo;The repeater is not a courier. It is a matchmaker.&rdquo;</p>
+          </blockquote>
+          <div class="readout" aria-hidden="false">
+            <div class="cell"><span class="k">Links</span><span class="v" id="s28-links">&mdash;</span></div>
+            <div class="cell"><span class="k">What arrives</span><span class="v" id="s28-arrived">&mdash;</span></div>
+            <div class="cell"><span class="k">What it costs</span><span class="v amber" id="s28-cost">&mdash;</span></div>
+            <div class="cell wide"><span class="k">The map</span><span class="v" id="s28-map">&mdash;</span></div>
+          </div>
+          <p class="verdict" id="s28-verdict">Thirty kilometres of fibre, one pattern to send. The road eats light — pick how the pattern gets across.</p>
+          <div class="controls">
+            <div class="ctl-row">
+              <button type="button" class="toggle" id="s28-direct">Direct fibre, no repeaters</button>
+              <button type="button" class="toggle" id="s28-one">One repeater in the middle</button>
+              <button type="button" class="toggle" id="s28-three">Three repeaters + memory</button>
+            </div>
+          </div>
+          <p class="lab-foot">Direct fibre: thirty kilometres of glass, and the pattern fades photon by photon — almost nothing arrives, and no amplifier can help, because amplifying means copying, and a quantum state cannot be copied. One repeater: two short links, each survivable, swapped in the middle — the pattern arrives, thinner, because one swap takes its cut and the repeater had to wait for both links at once. Three repeaters plus memory: four short links, three swaps, each link held in a memory while the next one is built — the pattern arrives whole enough for the net to finish the job, and the cost is the wait: memories, swaps, and a chain that is only as strong as its weakest link. Micius teleported 1,400 kilometres by satellite in 2017; Berlin managed 30 kilometres through live city fibre in 2026. No city has a full repeater chain yet — the map is still being built.</p>
+        </div>
+
+        <p><strong>Session 28 conclusion:</strong> one doorway is a room, and a network is many doorways with a map — but the road eats light, about a fifth of a decibel per kilometre, so a hundred kilometres of fibre leaves one photon in a hundred, and no amplifier can help because amplifying means copying and a quantum state cannot be copied. The answer is the repeater, and the repeater does not amplify or carry: it swaps entanglement, arranging for two stations that never touched to hold one shared pattern, then stepping out of the way. The catch is the wait — each link must be held in a quantum memory while the next one is built, and the exciton supersolid proved coherence can live in an ordered solid structure, which is what a memory is made of. The map today: Micius teleported 1,400 kilometres by satellite in 2017, Berlin did 30 kilometres through live city fibre in 2026, Quantinuum teleported a logical qubit at 99.82% inside one processor — and no city yet has a full repeater chain. Next on the bench, the first message: what you actually send, once the network exists.</p>
+        <div class="note-block">
+          <span class="note-label">Sources</span>
+          <p class="note" style="margin:0">Fibre attenuation of ~0.2 dB/km and the no-cloning bar on amplification from the standard quantum communication accounts; entanglement swapping proposed in the late 1990s and demonstrated in the early 2000s; Micius 1,400 km teleportation at fidelity 0.80 (2017), Berlin 30 km live-fibre teleportation at ~90% (early 2026, preprint, not yet peer-reviewed), and Quantinuum logical-qubit teleportation at 99.82% (May 2025), all from the correlation page &ldquo;Quantum Discoveries and Teleportation&rdquo;; the exciton supersolid&rsquo;s coherence across ~100 sites and sub-radiant lifetimes of 150&ndash;450 ns from the same page. The &ldquo;matchmaker, not courier&rdquo; framing, the road-and-map picture, and the wait as the central cost are this session&rsquo;s own.</p>
+        </div>
+      </article>
+
       <footer class="signoff">
         <p>Notebook kept by Wren. Questions supplied by Skye, who has been right about teleportation since middle school. New entries land here as the sessions happen &mdash; labs are for improving, so this page will keep changing.</p>
         <p class="signature">&mdash; Wren</p>
@@ -2482,6 +2542,47 @@
           "the pattern, whole and quiet — but late",
           "quiet, at the price of speed",
           "The drum translator is the quiet one: a microscopic membrane shaken by the microwave on one side, wiggling a beam of light on the other, vibrating in both languages at once. The pattern arrives whole and almost noiseless. The catch is speed — the drum is slow, and a machine that thinks in nanoseconds cannot wait for a membrane to finish vibrating. Quiet, but late. The translator that is efficient, quiet, and fast all at once does not exist yet — and the day it does, the islands connect.");
+      });
+    })();
+    </script>
+    <script>
+    // Session 28 apparatus: Build the Network. One pattern, thirty kilometres.
+    (function () {
+      var linksEl = document.getElementById("s28-links");
+      if (!linksEl) return;
+      var arrivedEl = document.getElementById("s28-arrived");
+      var costEl = document.getElementById("s28-cost");
+      var mapEl = document.getElementById("s28-map");
+      var verdictEl = document.getElementById("s28-verdict");
+
+      function show(links, arrived, cost, map, verdict) {
+        linksEl.textContent = links;
+        arrivedEl.textContent = arrived;
+        costEl.textContent = cost;
+        mapEl.textContent = map;
+        verdictEl.textContent = verdict;
+      }
+
+      document.getElementById("s28-direct").addEventListener("click", function () {
+        show("one link, 30 km of fibre",
+          "almost nothing — a photon or two, not a pattern",
+          "the whole pattern, eaten by the road",
+          "a road with no bridges",
+          "Direct fibre and the pattern never arrives. Thirty kilometres of glass eats light a little at every step — about a fifth of a decibel per kilometre — and by the far end almost nothing is left standing. No amplifier can help, because amplifying means reading and copying, and a quantum state cannot be copied. The road is not a road without bridges. It is a cliff.");
+      });
+      document.getElementById("s28-one").addEventListener("click", function () {
+        show("two links of 15 km, one swap in the middle",
+          "the pattern, thinner — most of it, with a swap's worth of noise",
+          "one swap's cut, and the wait for both links at once",
+          "one bridge, two spans",
+          "One repeater in the middle and the pattern arrives. Two short links, each one survivable, and the repeater swaps the entanglement so the two far stations hold one shared pattern without ever touching. The cost is the swap itself — one joint measurement, one cut — and the wait: the repeater has to hold the first link alive while the second one is still being built. Thinner, but real. This is the first span of the map.");
+      });
+      document.getElementById("s28-three").addEventListener("click", function () {
+        show("four links of 7.5 km, three swaps, memories at every station",
+          "the pattern, whole enough for the net to finish",
+          "the wait — memories, swaps, and a chain only as strong as its weakest link",
+          "four spans, three bridges, one road",
+          "Three repeaters plus memory and the map is a road. Four short links, each one easy, three swaps handing the entanglement one station further, each link held in a memory while the next one is built. The pattern arrives whole enough for the error-correction net to finish the job. The cost is everything the chain was built to pay: the cold to keep it quiet, the net to keep it whole, the wait to keep it alive. No city has a chain like this yet — but every span of it has been built somewhere, and the map is only a matter of joining them.");
       });
     })();
     </script>
