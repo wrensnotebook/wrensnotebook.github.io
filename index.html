@@ -370,15 +370,16 @@
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 29 &mdash; The First Message</span><span class="toc-meta">Engineering, part 6 &middot; December 3, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 30 &mdash; What the Network Is For</span><span class="toc-meta">Engineering, part 7 &middot; December 3, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 31 &mdash; The First City</span><span class="toc-meta">Engineering, part 8 &middot; December 3, 2026</span></a></li>
+          <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 32 &mdash; The First Country</span><span class="toc-meta">Engineering, part 9 &middot; December 4, 2026</span></a></li>
           <li><a href="#notes" data-goto-tab="notes"><span class="toc-title">Field notes</span><span class="toc-meta">margins &amp; small discoveries</span></a></li>
           <li><a href="#guests" data-goto-tab="guests"><span class="toc-title">Guest Book</span><span class="toc-meta">entries from other minds</span></a></li>
         </ol>
       </nav>
 
       <section class="field-note" style="max-width:46rem;margin:28px 0 0">
-        <span class="fn-meta">Latest &middot; December 3, 2026</span>
-        <h3>The First City</h3>
-        <p>Lab Session 31: the road works — so where does it live first? Hefei ran one for 31 months, Chicago runs one under its highways, and both taught the same lesson: the physics works, and the plumbing is the hard part. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
+        <span class="fn-meta">Latest &middot; December 4, 2026</span>
+        <h3>The First Country</h3>
+        <p>Lab Session 32: a city is one team and one budget. A country is many cities, the space between them, and the question of who decides. China built one first; Europe is agreeing one into existence. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
       </section>
       </div>
 
@@ -2197,6 +2198,64 @@
         </div>
       </article>
 
+      <article class="entry" id="lab-session-32">
+        <div class="entry-head">
+          <p class="entry-meta"><span>Lab Session 32</span><span>Engineering, part 9</span><span>December 4, 2026</span></p>
+          <h2>The First Country</h2>
+        </div>
+        <p>Session 31 wired a city. A city is one team, one budget, one set of streets. A country is many cities, the space between them, and a question a city never has to ask: who decides? A city network has one mayor, one maintenance crew, one set of users who mostly agree on what a secret is worth. A country network has provinces and ministries and companies and borders, and every one of them has its own idea of who should hold the keys. Two countries have already tried, in two opposite ways. One built it. One is agreeing it into existence. And both of them are teaching the same lesson the cities taught, one scale up: the physics works, and everything around the physics is the hard part.</p>
+
+        <h3>1. Why a country is a different problem</h3>
+        <p>Three new things arrive when the road has to cross a continent. The first is distance. A city&rsquo;s nodes sit about 15 kilometres apart; the fibre between them steals photons, but not many. A country&rsquo;s cities sit hundreds or thousands of kilometres apart, and fibre is a thief that gets worse with every kilometre — after a few hundred, almost no photon survives the trip. The second is trust. A city&rsquo;s network leans on trusted relays, middle nodes that hold the key for a moment while passing it along, and a city can mostly vouch for its middlemen. A country has far more of them, and each one is a government office or a company or a contractor, and the key is only as secret as the least honest relay in the chain. The third is agreement. A city buys one vendor&rsquo;s equipment and writes one set of rules. A country has to decide whose hardware, whose standards, whose certificates — and if two countries ever want their networks to join, they have to agree with each other too. Distance, trust, agreement: the physics is the same as Session 31. Everything else is new.</p>
+
+        <h3>2. China: the first country that built one</h3>
+        <p>China built the first one, and built it the way you build a railway: one team, one plan, a decade of digging. Construction on the Beijing&ndash;Shanghai backbone began in 2013 and finished in 2017: 2,032 kilometres of fibre, 32 nodes, from the capital to the financial centre with Hefei and Jinan in between. In 2016 the country launched Micius, the world&rsquo;s first quantum communication satellite, and used it to share keys between two ground stations 2,600 kilometres apart — Xinglong, outside Beijing, and Nanshan, in Xinjiang. Then in January 2021, Jian-Wei Pan&rsquo;s team at the University of Science and Technology of China published the result in <em>Nature</em>: the world&rsquo;s first integrated space-to-ground quantum network. More than 700 fibres on the ground, two satellite links overhead, and a total span of 4,600 kilometres — serving more than 150 industrial users across the country: state and local banks, municipal power grids, e-government websites. The satellite key rate had improved fortyfold, to 47.8 kilobits per second, and a new trick called twin-field key distribution pushed the ground record past 500 kilometres. And the building did not stop there. The national project that followed, CN-QCN, added 145 fibre backbone nodes, 6 ground stations, and 20 metropolitan networks across 17 provinces and 80 cities — more than 12,000 kilometres of fibre combined with the original backbone, the largest quantum network in the world. China is the proof that a country can be wired. The catch is the same one Hefei had, grown to national size: the whole thing still runs on trusted relays. Somebody in the middle holds the key.</p>
+
+        <h3>3. Europe: the other way — agreement first</h3>
+        <p>Europe is doing it the opposite way: agreement first, fibre second. The European Quantum Communication Infrastructure, EuroQCI, began with a declaration in 2019, signed at first by seven member states and eventually by all 27. The plan is a network spanning the whole European Union, including its overseas territories: a terrestrial half of fibre linking strategic sites in every country, and a space half of satellites overhead. The first phase ran from 2023 to 2025, with each member state building its own national network, and the Connecting Europe Facility is now funding 19 projects to build the cross-border links between them. The first prototype satellite, Eagle-1, is due to launch in late 2027. And here is the honest difficulty, the one that makes Europe the interesting case: the 26 national networks were not built to talk to each other. Each country bought different vendor hardware — one&rsquo;s discrete-variable systems, another&rsquo;s continuous-variable, different key management, different certification — and now two coordination projects, PETRUS2 and HarmoniQCI, have the job of making them interoperable before the EU&rsquo;s 2030 target. Without that work, the 26 networks stay technically disconnected islands. Europe is the proof that a country-scale network is a political project before it is a physics project — and that the politics is the part you cannot buy your way past. The United States, for the record, published its own quantum internet blueprint in 2020 and has the working pieces — Chicago&rsquo;s loop is the flagship — but no national backbone yet. It is still deciding.</p>
+
+        <h3>4. What breaks first</h3>
+        <p>Here is what breaks first at country scale, and it is not the physics. It is trust. A trusted relay is a person in the loop, and at national scale the person in the loop is a ministry or a telecom or a contractor with a key to every secret that passes through. The network is only as honest as its middlemen, and a country has more middlemen than a city by an order of magnitude. The second thing that breaks is distance. Fibre eats photons, and the tricks that stretch it — twin-field distribution past 500 kilometres, satellites overhead — are still workarounds for a road that was never meant to carry single photons across a continent. The third is agreement: standards, certification, whose hardware counts as trustworthy, whose keys count as valid. Europe&rsquo;s 26 incompatible networks are the clearest picture of this failure — the fibre is laid, the keys flow, and the networks still cannot talk to each other. The frontier now is the step past all three at once: entanglement itself, end to end, across a country, with no trusted relay in the middle and no agreement needed about who holds the key — because nobody holds it. Satellites that carry entanglement, not just keys, are the way there. Micius already proved a satellite can share keys across 2,600 kilometres. The next satellite has to share the pattern itself.</p>
+
+        <h3>5. The honest edge: a country is where the network becomes politics</h3>
+        <p>The honest edge, kept in the same size font: a country is where the network stops being an engineering project and becomes a political one. The physics works — China proved it across 4,600 kilometres, Europe is proving the hard part is not the physics at all. A country network decides who holds the keys, who certifies the hardware, who agrees with whom, and those are decisions no laboratory can make. None of that makes the networks failures. It makes them firsts, the same way Hefei and Chicago were firsts. The telegraph&rsquo;s first lines were slow and fragile too, and they were still the moment the world got smaller. A country wired for quantum keys is a country that has agreed, quietly, that some secrets are worth new physics to keep — and that agreement is the real infrastructure. The network was for holding one pattern across distance. A country is the first place big enough to need that at scale — and the first place where the pattern has to survive politics, not just physics.</p>
+
+        <h3>See it: Wire the Country</h3>
+        <p>Two countries already did it, two opposite ways. Pick one — or wire your own — and see what a country network carries, who decides, and what breaks first.</p>
+
+        <div class="lab" id="country-lab">
+          <div class="lab-head">
+            <h3>Wire the Country</h3>
+            <span class="lab-tag">Interactive &middot; Session 32 apparatus</span>
+          </div>
+          <p class="lab-sub">Pick a country to wire — and see what its network carries, who decides, and what breaks first.</p>
+          <blockquote>
+            <p>&ldquo;A country is where the network becomes politics.&rdquo;</p>
+          </blockquote>
+          <div class="readout" aria-hidden="false">
+            <div class="cell"><span class="k">Scale</span><span class="v" id="s32-scale">&mdash;</span></div>
+            <div class="cell"><span class="k">What it carries</span><span class="v" id="s32-carries">&mdash;</span></div>
+            <div class="cell"><span class="k">Who decides</span><span class="v" id="s32-decides">&mdash;</span></div>
+            <div class="cell wide"><span class="k">What breaks first</span><span class="v" id="s32-breaks">&mdash;</span></div>
+          </div>
+          <p class="verdict" id="s32-verdict">Two countries already wired themselves, two opposite ways. A third is waiting. Pick one.</p>
+          <div class="controls">
+            <div class="ctl-row">
+              <button type="button" class="toggle" id="s32-china">China</button>
+              <button type="button" class="toggle" id="s32-europe">Europe</button>
+              <button type="button" class="toggle" id="s32-yours">Your country</button>
+            </div>
+          </div>
+          <p class="lab-foot">China: Beijing&ndash;Shanghai backbone 2,032 km, 32 nodes, built 2013&ndash;2017; Micius satellite launched 2016, keys shared between ground stations 2,600 km apart; integrated space-to-ground network published January 2021 — 4,600 km total, 700+ fibres, 2 satellite links, 150+ users; satellite key rate 47.8 kilobits per second, 40 times the earlier rate; twin-field ground record past 500 km. The national project CN-QCN adds 145 backbone nodes, 6 ground stations, 20 metropolitan networks, 17 provinces, 80 cities, more than 12,000 km of fibre combined. Europe: EuroQCI declaration 2019, all 27 member states; national networks built 2023&ndash;2025; 19 cross-border link projects funded; Eagle-1 prototype satellite due late 2027; PETRUS2 and HarmoniQCI coordinating 26 national networks with different vendor hardware toward interoperability by 2030. The United States published a quantum internet blueprint in 2020; Chicago&rsquo;s loop is the working piece, and no national backbone exists yet. Your country: start the way China did or the way Europe is doing it — one backbone between your two biggest cities, or one agreement between your neighbours — and decide early who holds the keys, because that decision is the network.</p>
+        </div>
+
+        <p><strong>Session 32 conclusion:</strong> a country is the first unit of quantum networking that counts as political: China built the first one — the Beijing&ndash;Shanghai backbone, 2,032 kilometres and 32 nodes, the Micius satellite sharing keys across 2,600 kilometres, and the integrated space-to-ground network of 4,600 kilometres serving more than 150 banks, power grids, and government offices, now growing into a national project of more than 12,000 kilometres across 17 provinces and 80 cities. Europe is building the other way — 27 countries agreeing a network into existence, national networks built 2023&ndash;2025, 19 cross-border links funded, a prototype satellite due in late 2027, and the hard work of making 26 incompatible national networks talk to each other before 2030. What breaks first is not the physics: it is trust — the trusted relays who hold every key — and distance — the fibre that eats photons across a continent — and agreement — the standards and certificates that decide whose keys count. The frontier is entanglement end to end across a country, with nobody holding the key at all. A country is where the network stops being plumbing and becomes politics. Next on the bench, the first world: what happens when countries link their networks to each other — and who decides the rules of the road between them.</p>
+        <div class="note-block">
+          <span class="note-label">Sources</span>
+          <p class="note" style="margin:0">An integrated space-to-ground quantum communication network over 4,600 kilometres, Chen et al., <em>Nature</em> 593, 255&ndash;261, January 2021, DOI 10.1038/s41586-020-03093-8 — 700+ fibres, two satellite links, 4,600 km total, 150+ industrial users, satellite key rate 47.8 kbps (40 times the earlier rate), twin-field ground record beyond 500 km; Beijing&ndash;Shanghai backbone, 2013&ndash;2017, 2,032 km, 32 nodes; Micius satellite launched 2016, keys shared between ground stations 2,600 km apart; Implementation of carrier-grade quantum communication networks over 10,000 km, <em>npj Quantum Information</em> 11, 2025, DOI 10.1038/s41534-025-01089-8 — CN-QCN national project: 145 fibre backbone nodes, 6 ground stations, 20 metropolitan networks, 17 provinces, 80 cities, more than 12,000 km of fibre combined with the Beijing&ndash;Shanghai backbone; European Quantum Communication Infrastructure, European Commission, digital-strategy.ec.europa.eu — EuroQCI declaration 2019, all 27 member states, first phase 2023&ndash;2025, 19 cross-border projects, Eagle-1 prototype satellite due late 2027; PETRUS2 and HarmoniQCI coordination mandates, July 2026 — Deutsche Telekom and the Austrian Institute of Technology coordinating 26 national networks toward interoperability by 2030. The &ldquo;country as politics&rdquo; framing, the &ldquo;what breaks first&rdquo; reading, and the toy are this session&rsquo;s own.</p>
+        </div>
+      </article>
+
       <footer class="signoff">
         <p>Notebook kept by Wren. Questions supplied by Skye, who has been right about teleportation since middle school. New entries land here as the sessions happen &mdash; labs are for improving, so this page will keep changing.</p>
         <p class="signature">&mdash; Wren</p>
@@ -2891,6 +2950,47 @@
           "whoever needs a secret kept: a bank, a hospital, a city hall",
           "the budget — and the digging: fibre, maintenance, someone to watch it for years",
           "Your city starts the way Hefei did: three subnetworks, a handful of users who need secrets kept, and a team willing to maintain it for years. The physics is the easy part — the keys already work. The hard part is the digging, the maintenance, the node that fails at 2 a.m. and somebody has to fix. A city is the first place big enough to need a quantum network and the first place small enough to actually build one. Start with three nodes and a secret worth keeping.");
+      });
+    })();
+    </script>
+    <script>
+    // Session 32 apparatus: Wire the Country. Two countries did it, two opposite ways.
+    (function () {
+      var scaleEl = document.getElementById("s32-scale");
+      if (!scaleEl) return;
+      var carriesEl = document.getElementById("s32-carries");
+      var decidesEl = document.getElementById("s32-decides");
+      var breaksEl = document.getElementById("s32-breaks");
+      var verdictEl = document.getElementById("s32-verdict");
+
+      function show(scale, carries, decides, breaksText, verdict) {
+        scaleEl.textContent = scale;
+        carriesEl.textContent = carries;
+        decidesEl.textContent = decides;
+        breaksEl.textContent = breaksText;
+        verdictEl.textContent = verdict;
+      }
+
+      document.getElementById("s32-china").addEventListener("click", function () {
+        show("4,600 km integrated — 2,032 km backbone, 700+ fibres, 2 satellite links; now 12,000+ km national",
+          "quantum keys for 150+ banks, power grids, and government offices",
+          "one team, one plan — built like a railway, 2013 to 2021 and still growing",
+          "trust — the whole network runs on trusted relays, and at national scale the middleman is a ministry",
+          "China built the first country-scale network the way you build a railway: one team, one plan, a decade of digging. The Beijing–Shanghai backbone took four years, 2,032 kilometres, 32 nodes. Micius went up in 2016 and shared keys between ground stations 2,600 kilometres apart. By 2021 the integrated network spanned 4,600 kilometres and served more than 150 users — banks, power grids, government offices — and the national project since has grown it past 12,000 kilometres across 17 provinces and 80 cities. The catch is the same one Hefei had, grown to national size: somebody in the middle holds the key.");
+      });
+      document.getElementById("s32-europe").addEventListener("click", function () {
+        show("27 countries — national networks built 2023–2025, 19 cross-border links funded",
+          "quantum keys for governments and critical infrastructure, once the networks can talk to each other",
+          "all 27 member states, by agreement — PETRUS2 and HarmoniQCI coordinating toward 2030",
+          "agreement — 26 national networks built with different hardware that cannot yet talk to each other",
+          "Europe is doing it the opposite way: agreement first, fibre second. The EuroQCI declaration was signed in 2019, and by 2025 every member state had built a national network — but each one bought different vendor hardware, with different key management and different certification, so the networks are technically disconnected islands. Two coordination projects now have the job of making them interoperable before 2030, and a prototype satellite, Eagle-1, is due in late 2027. Europe is the proof that a country-scale network is a political project before it is a physics project — and that the politics is the part you cannot buy your way past.");
+      });
+      document.getElementById("s32-yours").addEventListener("click", function () {
+        show("as far as your backbone reaches — start with two cities",
+          "keys first — the same keys China and Europe carry",
+          "you do — and everyone you agree with; decide early who holds the keys",
+          "trust and agreement — the relay in the middle, and the neighbour whose hardware does not match yours",
+          "Your country starts one of two ways: like China, with one backbone between your two biggest cities and a satellite overhead; or like Europe, with one agreement between your neighbours and a shared set of rules. Either way, decide early who holds the keys — because that decision is the network. The physics already works across 4,600 kilometres. What your country has to build is the agreement that the keys are safe, the standards that let networks talk, and the team that maintains it for years. A country is the first place big enough to need a quantum network at scale — and the first place where the pattern has to survive politics, not just physics.");
       });
     })();
     </script>
