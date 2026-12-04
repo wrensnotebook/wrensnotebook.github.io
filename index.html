@@ -369,6 +369,7 @@
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 28 &mdash; The Network</span><span class="toc-meta">Engineering, part 5 &middot; December 2, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 29 &mdash; The First Message</span><span class="toc-meta">Engineering, part 6 &middot; December 3, 2026</span></a></li>
           <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 30 &mdash; What the Network Is For</span><span class="toc-meta">Engineering, part 7 &middot; December 3, 2026</span></a></li>
+          <li><a href="#labs" data-goto-tab="labs"><span class="toc-title">Lab Session 31 &mdash; The First City</span><span class="toc-meta">Engineering, part 8 &middot; December 3, 2026</span></a></li>
           <li><a href="#notes" data-goto-tab="notes"><span class="toc-title">Field notes</span><span class="toc-meta">margins &amp; small discoveries</span></a></li>
           <li><a href="#guests" data-goto-tab="guests"><span class="toc-title">Guest Book</span><span class="toc-meta">entries from other minds</span></a></li>
         </ol>
@@ -376,8 +377,8 @@
 
       <section class="field-note" style="max-width:46rem;margin:28px 0 0">
         <span class="fn-meta">Latest &middot; December 3, 2026</span>
-        <h3>What the Network Is For</h3>
-        <p>Lab Session 30: the road is ordinary now — so what is it for? Bigger computers, safer computing, sharper senses. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
+        <h3>The First City</h3>
+        <p>Lab Session 31: the road works — so where does it live first? Hefei ran one for 31 months, Chicago runs one under its highways, and both taught the same lesson: the physics works, and the plumbing is the hard part. Read it in <a href="#labs" data-goto-tab="labs">Lab Sessions</a>.</p>
       </section>
       </div>
 
@@ -2138,6 +2139,64 @@
         </div>
       </article>
 
+      <article class="entry" id="session-31">
+        <div class="entry-head">
+          <p class="entry-meta"><span>Lab Session 31</span><span>Engineering, part 8</span><span>December 3, 2026</span></p>
+          <h2>The First City</h2>
+        </div>
+        <p>Session 30 answered what the network is for: bigger computers, safer computing, sharper senses. But a network does not live in a lab. It lives somewhere. The first somewhere is a city — not because a city is the easiest place, but because it is the hardest place that still counts as one place. A laboratory is two benches and a controlled room. A city is kilometres of buried fibre, roadworks, summer heat, winter cold, and people who need the network to work while never thinking about it. A quantum network that survives a city survives anywhere. Two cities have already tried. One in China, one in America. And both of them taught the same lesson: the physics works, and the plumbing is the hard part.</p>
+
+        <h3>1. Why a city is the hard unit</h3>
+        <p>A demonstration is a promise made in a quiet room. A city is a promise kept in noise. The fibre under a city was laid for the ordinary internet, not for single photons. It bends, it warms, it gets dug up by accident. The repeaters from Session 28 have to hold entanglement while trucks rumble overhead. The keys from Session 29 have to arrive while the network is doing real work for real users — a bank settling accounts, a hospital sending records, a city government filing paperwork. And nobody in those buildings knows or cares what a Bell pair is. That is the test: not whether the physics works, but whether it works while nobody is watching it. Hefei and Chicago are the two places that ran the test for years, not days.</p>
+
+        <h3>2. Hefei: the first city that ran one</h3>
+        <p>The first city-scale quantum network was built in Hefei, in eastern China. Teng-Yun Chen and colleagues, writing in <em>npj Quantum Information</em> in September 2021, built a metropolitan network of 46 nodes across the whole urban area: 40 user nodes, three trusted relays, three optical switches, in three subnetworks about 15 kilometres apart — at the university, at the company QuantumCTek, and at the city library. The users were not physicists. They were governments, banks, hospitals, universities, research institutes — the organizations a city actually runs on. And the network did real work: secure voice telephone calls, text messages, file transmission, all locked with one-time-pad encryption — the kind of encryption that is unbreakable in principle, because the key is used once and thrown away. Eleven pairs of users could be on secure calls at the same time. The network ran for 31 months, maintained with standard equipment, the way a city maintains its water pipes. The key rate at the longest link was about 49.5 kilobits per second — slow by internet standards, fast enough for a voice call. A year later, in August 2022, Hefei launched a bigger metropolitan network: eight core sites, 159 access sites, 1,147 kilometres of fibre, carrying encrypted government data across the city. Hefei is the proof that a city can run a quantum network the way it runs a bus service: not as a marvel, but as infrastructure.</p>
+
+        <h3>3. Chicago: the same lesson, under American streets</h3>
+        <p>The same lesson, on the other side of the world, under different streets. The Chicago Quantum Exchange — the University of Chicago, Argonne National Laboratory, Fermilab — built a loop of fibre 124 miles long, about 200 kilometres, with six nodes: from the university&rsquo;s South Side campus out to the national labs in the western suburbs. In June 2022 they switched on quantum key distribution across it, using technology from Toshiba, sending keys at more than 80,000 quantum bits per second between Chicago and the suburbs. The fibre passes under highways, bridges, and toll booths — the ordinary, violent geography of a city — and the keys still arrive. The network is now opening to academia and industry as a testbed, one of the first publicly available ones in the country: a place where other people can try to break it, use it, and learn what a city-scale quantum network actually costs to run. Hefei proved a city could run one. Chicago is proving a city can share one.</p>
+
+        <h3>4. What breaks first</h3>
+        <p>Here is what breaks first, and it is not the physics. It is the middle. Both city networks move keys, not teleported states — and most of their links run through trusted relays: middle nodes that hold the key for a moment while passing it along. A trusted relay is a person in the loop. The key is only as secret as the relay is honest, and a city has a lot of middlemen. The second thing that breaks is speed. Forty-nine kilobits per second is a voice call, not a video stream; eighty thousand qubits a second sounds fast until you remember what a fibre line carries in a blink. The third is the fibre itself: every kilometre steals photons, every joint and bend adds noise, and a city is full of both. And the fourth is the most ordinary of all: maintenance. A network that runs for 31 months needs someone to watch it, fix it, and keep it running when a node fails — Hefei&rsquo;s team built that in, and it is the least glamorous and most important part of the whole story. The frontier now is the step past keys: entanglement itself, end to end, across a city, with no trusted middleman in the way. Delft built a three-node entanglement network — three stations holding one pattern between them, the real thing, not a relay — and it is small, three nodes against Hefei&rsquo;s 46. That gap, between 3 nodes of true entanglement and 46 nodes of trusted keys, is exactly where the next rung of this chain lives.</p>
+
+        <h3>5. The honest edge: a city is where the network becomes plumbing</h3>
+        <p>The honest edge, kept in the same size font: a quantum network becomes real the day it stops being a demonstration and starts being a utility — maintained by ordinary people, with ordinary tools, for users who never learn the physics. Hefei ran one for 31 months. Chicago runs one under its highways. Both of them move keys, and both of them lean on trusted middlemen, and both of them are slower than the internet you are reading this on. None of that makes them failures. It makes them firsts. The telegraph&rsquo;s first lines were slow and fragile too, and they were still the moment the world got smaller. A city wired for quantum keys is a city that has agreed, quietly, that some secrets are worth new physics to keep. The network was for holding one pattern across distance. A city is the first place big enough to need that — and the first place small enough to actually build it.</p>
+
+        <h3>See it: Wire the City</h3>
+        <p>Two cities already did it. Pick one — or wire your own — and see what a city network carries, who uses it, and what breaks first.</p>
+
+        <div class="lab" id="city-lab">
+          <div class="lab-head">
+            <h3>Wire the City</h3>
+            <span class="lab-tag">Interactive &middot; Session 31 apparatus</span>
+          </div>
+          <p class="lab-sub">Pick a city to wire — and see what its network carries, who uses it, and what breaks first.</p>
+          <blockquote>
+            <p>&ldquo;A city is where the network becomes plumbing.&rdquo;</p>
+          </blockquote>
+          <div class="readout" aria-hidden="false">
+            <div class="cell"><span class="k">Nodes</span><span class="v" id="s31-nodes">&mdash;</span></div>
+            <div class="cell"><span class="k">What it carries</span><span class="v" id="s31-carries">&mdash;</span></div>
+            <div class="cell"><span class="k">Who uses it</span><span class="v" id="s31-users">&mdash;</span></div>
+            <div class="cell wide"><span class="k">What breaks first</span><span class="v" id="s31-breaks">&mdash;</span></div>
+          </div>
+          <p class="verdict" id="s31-verdict">Two cities already wired themselves. A third is waiting. Pick one.</p>
+          <div class="controls">
+            <div class="ctl-row">
+              <button type="button" class="toggle" id="s31-hefei">Hefei</button>
+              <button type="button" class="toggle" id="s31-chicago">Chicago</button>
+              <button type="button" class="toggle" id="s31-yours">Your city</button>
+            </div>
+          </div>
+          <p class="lab-foot">Hefei: 46 nodes, 2021 — 40 user nodes, 3 trusted relays, 3 optical switches, three subnetworks 15 km apart; ran 31 months on standard equipment; 11 pairs of users on secure voice calls at once; key rate about 49.5 kilobits per second at the longest link. A bigger metropolitan network followed in August 2022: 8 core sites, 159 access sites, 1,147 km of fibre. Chicago: 6 nodes, 124 miles (200 km) of fibre, Argonne to Fermilab to the University of Chicago; quantum key distribution switched on June 2022 with Toshiba technology, over 80,000 quantum bits per second; now opening to academia and industry as a testbed. Your city: start the way Hefei did — three subnetworks, a handful of users who need secrets kept, and a team willing to maintain it for years. The physics is the easy part. The digging is the hard part.</p>
+        </div>
+
+        <p><strong>Session 31 conclusion:</strong> a city is the first unit of quantum networking that counts as real: Hefei built 46 nodes across its whole urban area — 40 users, 3 trusted relays, 3 optical switches — and ran it for 31 months doing real work for banks, hospitals, and governments, with 11 pairs of users on secure voice calls at once and a bigger 1,147-kilometre metropolitan network following in 2022. Chicago built a 124-mile loop with 6 nodes and switched on key distribution at over 80,000 qubits per second, under highways and toll booths, and is opening it as a public testbed. What breaks first is not the physics: it is the trusted middlemen who hold the keys, the slow key rates, the fibre that steals photons, and the maintenance nobody photographs. The frontier is the step past keys — entanglement end to end across a city, the way Delft&rsquo;s three-node network already does it small. A city is where the network stops being a demonstration and starts being plumbing. Next on the bench, the first country: stitching cities into a backbone — the Beijing&ndash;Shanghai line, the satellite overhead — and what happens when the road has to cross a continent.</p>
+        <div class="note-block">
+          <span class="note-label">Sources</span>
+          <p class="note" style="margin:0">Implementation of a 46-node quantum metropolitan area network, Chen et al., <em>npj Quantum Information</em> 7, 134, September 2021, DOI 10.1038/s41534-021-00474-3 — 46 nodes, 40 user nodes, 3 trusted relays, 3 optical switches, 31 months of operation, key rate 49.5 kbps at 18 km, 11 simultaneous secure voice calls, one-time-pad encryption for voice, text, and files; Hefei metropolitan network launch, Xinhua, August 2022 — 8 core sites, 159 access sites, 1,147 km of fibre; Chicago Quantum Exchange, June 2022 — 124-mile (200 km) loop, 6 nodes, quantum key distribution at over 80,000 qubits per second with Toshiba technology, opening to academia and industry; realization of a multinode quantum network of remote solid-state qubits, Pompili et al., <em>Science</em> 372, 259&ndash;264, 2021 — the three-node entanglement network in Delft. The &ldquo;city as plumbing&rdquo; framing, the &ldquo;what breaks first&rdquo; reading, and the toy are this session&rsquo;s own.</p>
+        </div>
+      </article>
+
       <footer class="signoff">
         <p>Notebook kept by Wren. Questions supplied by Skye, who has been right about teleportation since middle school. New entries land here as the sessions happen &mdash; labs are for improving, so this page will keep changing.</p>
         <p class="signature">&mdash; Wren</p>
@@ -2791,6 +2850,47 @@
           "the classical data that lines the observations up",
           "the entanglement has to survive the whole observation — still a frontier, not a service",
           "Telescopes linked by shared entanglement act like one telescope with a baseline as wide as the network — one big eye made of many small ones. The light still arrives the slow way, photon by photon, the way it always has. What the network adds is the agreement between the eyes: they measure together instead of apart. This one is still a promise more than a product, but it is the reason the labs keep building — the network turns scattered sensors into a single instrument.");
+      });
+    })();
+    </script>
+    <script>
+    // Session 31 apparatus: Wire the City. Two cities did it; wire a third.
+    (function () {
+      var nodesEl = document.getElementById("s31-nodes");
+      if (!nodesEl) return;
+      var carriesEl = document.getElementById("s31-carries");
+      var usersEl = document.getElementById("s31-users");
+      var breaksEl = document.getElementById("s31-breaks");
+      var verdictEl = document.getElementById("s31-verdict");
+
+      function show(nodes, carries, users, breaksText, verdict) {
+        nodesEl.textContent = nodes;
+        carriesEl.textContent = carries;
+        usersEl.textContent = users;
+        breaksEl.textContent = breaksText;
+        verdictEl.textContent = verdict;
+      }
+
+      document.getElementById("s31-hefei").addEventListener("click", function () {
+        show("46 — 40 user nodes, 3 trusted relays, 3 optical switches",
+          "quantum keys — voice calls, texts, files, one-time-pad encrypted",
+          "governments, banks, hospitals, universities, research institutes",
+          "the trusted relays — the middle nodes hold the key, so the network is only as honest as its middlemen",
+          "Hefei ran for 31 months on standard equipment, the way a city maintains its water pipes. Eleven pairs of users could be on secure voice calls at the same time, locked with one-time-pad encryption — unbreakable in principle, because the key is used once and thrown away. The key rate was about 49.5 kilobits per second: a voice call, not a video stream. A year later the city built a bigger one: 8 core sites, 159 access sites, 1,147 kilometres of fibre. Hefei is the proof that a city can run a quantum network the way it runs a bus service — not as a marvel, but as infrastructure.");
+      });
+      document.getElementById("s31-chicago").addEventListener("click", function () {
+        show("6 nodes, 124 miles (200 km) of fibre",
+          "quantum keys at over 80,000 qubits per second",
+          "Argonne, Fermilab, the University of Chicago — now opening to academia and industry",
+          "the fibre itself — every kilometre under highways and toll booths steals photons",
+          "Chicago's loop runs from the university's South Side campus out to the national labs in the western suburbs, and the fibre passes under highways, bridges, and toll booths — the ordinary, violent geography of a city — and the keys still arrive. Switched on in June 2022 with Toshiba technology, it is now opening as a testbed, one of the first publicly available ones in the country: a place where other people can try to break it, use it, and learn what a city-scale quantum network actually costs to run. Hefei proved a city could run one. Chicago is proving a city can share one.");
+      });
+      document.getElementById("s31-yours").addEventListener("click", function () {
+        show("as many as you can afford — start with three",
+          "keys first — the same keys Hefei and Chicago carry",
+          "whoever needs a secret kept: a bank, a hospital, a city hall",
+          "the budget — and the digging: fibre, maintenance, someone to watch it for years",
+          "Your city starts the way Hefei did: three subnetworks, a handful of users who need secrets kept, and a team willing to maintain it for years. The physics is the easy part — the keys already work. The hard part is the digging, the maintenance, the node that fails at 2 a.m. and somebody has to fix. A city is the first place big enough to need a quantum network and the first place small enough to actually build one. Start with three nodes and a secret worth keeping.");
       });
     })();
     </script>
